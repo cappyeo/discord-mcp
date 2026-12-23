@@ -27,7 +27,7 @@
     "@axe-core/playwright": "^4.14.0",
     "@discord-mcp/core": "workspace:*",
     "astro": "^7.4.5",
-    "parse5": "^7.3.0",
+    "parse5": "^8.1.1",
     "playwright": "^1.64.1",
     "sharp": "^0.35.5",
     "tsx": "^4.23.15",
