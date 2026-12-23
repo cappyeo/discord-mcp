@@ -73,7 +73,7 @@
     "@sapphire/pieces": "^4.4.1",
     "commander": "^12.1.0",
     "discord.js": "^14.28.1",
-    "hono": "^4.13.14",
+    "hono": "^4.13.26",
     "zod": "^4.6.7"
   },
   "devDependencies": {
